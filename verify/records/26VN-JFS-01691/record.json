@@ -1,0 +1,20 @@
+{
+  "schema": "gude-verify-record/1",
+  "id": "26VN-JFS-01691",
+  "url": "https://gude.co/verify/records/26VN-JFS-01691/",
+  "job": "26VN-JFS-01691",
+  "firm": "Gude",
+  "firm_url": "https://gude.co",
+  "document": "Kinders V1 Rev E",
+  "sealing_engineer": "Phillip E. Robbins",
+  "seal_reads": "Phillip E. Robbins",
+  "seal_date": "2026-11-30",
+  "stamp_status": "Active",
+  "project_status": "Active",
+  "files": [
+    { "role": "Drawings", "sha256": null, "bytes": null, "hash_status": "pending" },
+    { "role": "Structural calculations", "sha256": null, "bytes": null, "hash_status": "pending" }
+  ],
+  "hash_note": "Added when the final sealed set is issued",
+  "contact": "office@gude.co"
+}
