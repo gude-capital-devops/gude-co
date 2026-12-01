@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Records log — Stamp verification — Gude</title>
+<meta name="description" content="Log of Gude engineering stamp records.">
+<link rel="stylesheet" href="../../brand/theme.css">
+<link rel="icon" href="../../brand/favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="../../brand/favicon.ico?v=4" sizes="16x16 32x32">
+<link rel="apple-touch-icon" href="../../brand/apple-touch-icon.png?v=4">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; line-height: 1.55; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+  .site-header { padding: 28px 0; }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+  .nav-lanes { font-size: 11px; letter-spacing: 0.06em; }
+  .nav-lanes a { text-decoration: none; }
+  .nav-lanes .sep { padding: 0 8px; }
+  .verify-page { max-width: 640px; padding: 56px 0 80px; }
+  .verify-page.wide { max-width: 900px; }
+  .verify-page h1 { font-size: 28px; letter-spacing: 0.14em; font-weight: 700; margin-bottom: 8px; color: var(--garnet-black); }
+  .kicker { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--port-red); font-weight: 700; margin-bottom: 28px; }
+  .status-banner { font-size: 13px; letter-spacing: 0.06em; line-height: 1.5; padding: 14px 16px; margin-bottom: 36px;
+    background: #EEF6EF; border: 1px solid #9CC5A1; border-left: 4px solid #2E7D32; color: var(--garnet-black); }
+  .status-banner strong { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; color: #1B5E20; }
+  .record { border-top: 1px solid #E4DCDC; }
+  .record-row { display: grid; grid-template-columns: 160px 1fr; gap: 12px 24px; padding: 18px 0; border-bottom: 1px solid #E4DCDC; align-items: start; }
+  .record-row dt { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--iron-ash); }
+  .record-row dd { font-size: 15px; color: var(--garnet-black); margin: 0; }
+  .record-row dd.mono { font-family: ui-monospace, "Cascadia Code", "Segoe UI Mono", monospace; letter-spacing: 0.03em; }
+  .record-row dd a { font-weight: 700; text-decoration: none; }
+  .record-row .sub { display: block; font-size: 13px; color: var(--iron-ash); }
+  .check { margin-top: 36px; }
+  .block-label { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--iron-ash); font-weight: 700; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid var(--garnet-black); }
+  .verify-note { font-size: 14px; color: var(--iron-ash); max-width: 36em; margin-bottom: 14px; }
+  .drop { display: block; border: 2px dashed #C9BDBD; padding: 22px 16px; text-align: center; font-size: 14px; color: var(--garnet-black); cursor: pointer; background: #FBF8F8; }
+  .drop.over { border-color: var(--port-red); background: #F6EEEE; }
+  .drop input { display: none; }
+  .check-result { margin-top: 14px; font-size: 14px; color: var(--garnet-black); word-break: break-all; }
+  .check-result .mono { font-family: ui-monospace, "Cascadia Code", "Segoe UI Mono", monospace; font-size: 13px; }
+  .qr { margin-top: 32px; display: flex; gap: 16px; align-items: center; font-size: 13px; color: var(--iron-ash); }
+  .qr img { width: 112px; height: 112px; }
+  table.log { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.log th { text-align: left; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--iron-ash); padding: 10px 8px; border-bottom: 2px solid var(--garnet-black); }
+  table.log td { padding: 14px 8px; border-bottom: 1px solid #E4DCDC; color: var(--garnet-black); vertical-align: top; }
+  table.log a { font-weight: 700; text-decoration: none; }
+  .verify-back { margin-top: 32px; font-size: 13px; }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 24px; }
+    .record-row { grid-template-columns: 1fr; gap: 4px; }
+    table.log th:nth-child(4), table.log td:nth-child(4) { display: none; }
+  }
+</style>
+</head>
+<body class="lane">
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="https://gude.co" aria-label="Gude"><img class="logo-mark" src="../../brand/gude-logo-white.svg" alt=""></a>
+    <nav class="nav-lanes" aria-label="Service lanes">
+      <a href="https://evaluation.gude.co">Evaluation</a><span class="sep">+</span>
+      <a href="https://dixon.gude.co">Engineering</a><span class="sep">+</span>
+      <a href="https://plans.gude.co">Plan Review</a>
+    </nav>
+  </div>
+</header>
+<main class="band-light">
+  <div class="wrap">
+    <div class="verify-page wide">
+      <h1>VERIFY</h1>
+      <p class="kicker">Records log</p>
+      <p class="verify-note">Gude engineering stamp records, newest first. Open a record to check a file against it.</p>
+      <table class="log">
+        <thead><tr><th>Job</th><th>Document</th><th>Sealed by</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono"><a href="https://gude.co/verify/records/26VN-JFS-01691/">26VN-JFS-01691</a></td><td>Kinders V1 Rev E</td><td>Phillip E. Robbins, 11/30/2026</td><td>Stamp Active &middot; Project Active</td></tr>
+        </tbody>
+      </table>
+      <p class="verify-back"><a href="https://gude.co/verify/">About stamp verification</a></p>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-bar">
+    <a class="wordmark footer-mark" href="https://gude.co" aria-label="Gude">
+      <img class="logo-mark" src="../../brand/gude-logo-white.svg" alt="">
+    </a>
+    <div class="footer-end">
+      <nav class="footer-links" aria-label="Legal">
+        <a href="https://gude.co/privacy">Privacy Policy</a><span class="sep">|</span>
+        <a href="https://gude.co/terms">Terms of Use</a><span class="sep">|</span>
+        <a href="https://gude.co/contact">Contact Us</a>
+      </nav>
+      <p class="legal">&copy; 2016 Gude. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
